@@ -1,5 +1,9 @@
 # Быстрое скрытие папок `.vscode`
 
+<p align="center">
+    <img width="100%" src="Img/Gemini_Generated_Image_a612a135ab8e525a.jpeg">
+</p>
+
 ## Как запускать
 
 - Двойной клик по `vscode-fast.vbs` — тихо запускает PowerShell и показывает результат в окне.
