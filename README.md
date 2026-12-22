@@ -83,6 +83,12 @@
 - `bin\es.exe` — официальный CLI Everything (https://www.voidtools.com/downloads/). Нужно скачать отдельно.
 - `vscode.ps1`, `vscode.vbs` — исходные скрипты первой версии, оставлены без изменений.
 
+## 📺 Видео-обзор
+
+[![Смотреть на YouTube](https://img.youtube.com/vi/nyZFYC8_KXQ/maxresdefault.jpg)](https://youtu.be/nyZFYC8_KXQ)
+
+Посмотри, как скрипт прячет папки `.vscode` за пару кликов.
+
 ---
 
 ## Репозиторий
